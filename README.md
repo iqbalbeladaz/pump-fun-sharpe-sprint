@@ -32,7 +32,7 @@ Deterministic: no clock, no randomness, iteration only over insertion-ordered ma
 | Trades | 62 fills over 30 coins, 30 round trips, 5 wins |
 | Best single coin | +0.042 SOL |
 
-The dev window is a brutal down market — every house baseline loses money on it — so the edge here is defense: lose ~0.0005 SOL per dud while keeping the upside when a coin runs. The 90% bootstrap interval over coins is wide (−0.056 .. +0.011 SOL), because one runner carries the score; on rebuilt copies of the window the bot typically loses a little, which is the honest read of any sniper on this market.
+The dev window is a brutal down market — every house baseline loses money on it — so the edge here is defense: lose ~0.0005 SOL per dud while keeping the upside when a coin runs. The 90% bootstrap interval over coins is wide (−0.013 .. +0.123 SOL), because one runner carries the score; on rebuilt copies of the window the bot typically loses a little, which is the honest read of any sniper on this market.
 
 ## Run it
 
